@@ -1,3 +1,9 @@
+# Learning 
+-- select statement 
+-- DISTINCT
+-- PEMDAS
+-- COUNT
+
 SELECT 
 employee_id,
 first_name,
@@ -7,7 +13,10 @@ FROM
 parks_and_recreation.employee_demographics;
 
 # UNIQUE 
-SELECT 
+SELECT distinct
 gender,first_name
- FROM employee_demographics;
+ FROM parks_and_recreation.employee_demographics;
 
+-- Count 
+SELECT count(distinct employee_id)
+ FROM parks_and_recreation.employee_demographics;
